@@ -1,63 +1,23 @@
 # Hi, I'm Amirhassan Adeli 👋
 
-## AI Inference Engineer
+## AI Engineer | Focused on Inference, Optimization & Deployment
 
-I build, optimize, and deploy AI models for real-world applications.
+I'm interested in the engineering behind practical AI systems: how models are evaluated, optimized, served, and integrated into real applications.
 
-My work focuses on **efficient and production-ready AI inference** across three domains:
-
-- 🟦 **Computer Vision**
-- 🟪 **Language Models & Generative AI**
-- 🟩 **Signal Processing & Time-Series ML**
-
-My goal is to bridge the gap between **trained AI models and reliable production systems** — from model optimization and inference to APIs, deployment, and real-world applications.
+My main focus is AI inference and deployment, with applied project work in language models and computer vision.
 
 ---
 
 ## 🚀 Areas of Focus
+AI Inference and Model Deployment
 
-### 🟦 Computer Vision
+Model Performance Evaluation and Benchmarking
 
-- Image Classification
-- Object Detection & Image Analysis
-- Medical Imaging
-- Deep Learning Inference
-- Model Optimization & Deployment
-- OpenCV & PyTorch
+Language Model Applications and RAG
 
-### 🟪 Language Models & Generative AI
+Computer Vision Pipelines
 
-- LLM Inference
-- Retrieval-Augmented Generation (RAG)
-- Document Intelligence
-- AI Agents & LLM Workflows
-- Embeddings & Vector Search
-- Local LLM Deployment
-- LangChain & Ollama
-
-### 🟩 Signal Processing & Time-Series ML
-
-- Digital Signal Processing (DSP)
-- Time-Series Analysis
-- Feature Extraction
-- Signal Classification
-- Anomaly Detection
-- Machine Learning for Signal Data
-
----
-
-## ⚙️ AI Inference & Engineering
-
-I am particularly interested in the engineering challenges behind deploying AI models efficiently:
-
-- Model Inference & Serving
-- Model Optimization
-- Quantization
-- GPU/CPU Inference
-- Latency & Throughput Optimization
-- REST APIs for AI Models
-- Containerized AI Deployment
-- Production AI Systems
+Python-Based AI Engineering
 
 ---
 
@@ -68,20 +28,17 @@ I am particularly interested in the engineering challenges behind deploying AI m
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-### LLM & Generative AI
+### LLM
 
 ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
 ### Data & Signal Processing
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
 ### Backend & Infrastructure
 
@@ -99,7 +56,7 @@ I am particularly interested in the engineering challenges behind deploying AI m
 - Model Optimization
 - Quantization
 - Computer Vision Deployment
-- RAG & Production LLM Systems
+- Production LLM Systems
 - Signal Processing & Time-Series ML
 - MLOps & AI Infrastructure
 
